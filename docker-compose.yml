@@ -1,0 +1,7 @@
+services:
+  prowlarr:
+    image: lscr.io/linuxserver/prowlarr
+    ports:
+      - "9696:9696"
+    volumes:
+      - ./config/prowlarr:/config
